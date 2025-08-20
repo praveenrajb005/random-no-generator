@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#btn{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+} 
+#btn:hover{
+    cursor: pointer;
+    background-color: cornflowerblue;
+    transition: 0.5em;
+}
+
+#mylb{
+    font-size: 3em;
+}
+.lab{
+    font-size: 3em;
+}
